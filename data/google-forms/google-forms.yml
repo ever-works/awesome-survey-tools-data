@@ -1,0 +1,13 @@
+name: "Google Forms"
+description: "Free survey and form tool included with Google Workspace and personal Google accounts. Supports question branching, response collection in Google Sheets, and real-time collaboration."
+source_url: "https://forms.google.com/"
+category: "Survey Platforms"
+tags:
+  - "free-plan"
+  - "api"
+  - "online-forms"
+  - "collaboration"
+  - "free"
+icon_url: "https://icons.duckduckgo.com/ip3/forms.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://forms.google.com/>\n"
+updated_at: "2026-11-21 08:49"

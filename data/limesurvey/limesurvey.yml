@@ -1,0 +1,13 @@
+name: "LimeSurvey"
+description: "Self-hosted open-source survey application for building complex questionnaires and managing responses. Suitable for academic research and enterprise surveys requiring data sovereignty."
+source_url: "https://www.limesurvey.org/"
+category: "Open Source"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "free-plan"
+  - "api"
+  - "academic-research"
+icon_url: "https://icons.duckduckgo.com/ip3/www.limesurvey.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.limesurvey.org/>\n- Repository: <https://github.com/LimeSurvey/LimeSurvey>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-11-21 08:49"

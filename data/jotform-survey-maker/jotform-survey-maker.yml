@@ -1,0 +1,13 @@
+name: "Jotform Survey Maker"
+description: "Online form builder with a dedicated survey maker, conditional logic, and payment integrations. Offers a free tier with submission limits and paid plans for higher volume."
+source_url: "https://www.jotform.com/"
+category: "Survey Platforms"
+tags:
+  - "free-plan"
+  - "freemium"
+  - "paid"
+  - "api"
+  - "online-forms"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jotform.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.jotform.com/>\n"
+updated_at: "2026-11-21 08:49"

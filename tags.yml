@@ -1,0 +1,74 @@
+- id: free-plan
+  name: "Free Plan"
+- id: freemium
+  name: "Freemium"
+- id: paid
+  name: "Paid"
+- id: api
+  name: "API"
+- id: ai-powered
+  name: "AI-Powered"
+- id: online-surveys
+  name: "Online Surveys"
+- id: enterprise
+  name: "Enterprise"
+- id: experience-management
+  name: "Experience Management"
+- id: feedback
+  name: "Feedback"
+- id: online-forms
+  name: "Online Forms"
+- id: collaboration
+  name: "Collaboration"
+- id: free
+  name: "Free"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: in-product-surveys
+  name: "In-Product Surveys"
+- id: academic-research
+  name: "Academic Research"
+- id: workflow-automation
+  name: "Workflow Automation"
+- id: nps
+  name: "NPS"
+- id: csat
+  name: "CSAT"
+- id: customer-experience
+  name: "Customer Experience"
+- id: customer-feedback
+  name: "Customer Feedback"
+- id: user-feedback
+  name: "User Feedback"
+- id: research-panels
+  name: "Research Panels"
+- id: participant-recruitment
+  name: "Participant Recruitment"
+- id: market-research
+  name: "Market Research"
+- id: consumer-insights
+  name: "Consumer Insights"
+- id: user-experience
+  name: "User Experience"
+- id: heatmaps
+  name: "Heatmaps"
+- id: saas
+  name: "SaaS"
+- id: product-analytics
+  name: "Product Analytics"
+- id: frontline-teams
+  name: "Frontline Teams"
+- id: employee-engagement
+  name: "Employee Engagement"
+- id: crm-integration
+  name: "CRM Integration"
+- id: education
+  name: "Education"
+- id: payments
+  name: "Payments"
+- id: javascript-library
+  name: "JavaScript Library"
+- id: embeddable-surveys
+  name: "Embeddable Surveys"

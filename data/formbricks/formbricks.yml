@@ -1,0 +1,13 @@
+name: "Formbricks"
+description: "Open-source experience management platform for in-product and website surveys. Can be self-hosted or used as a managed cloud service, targeting product teams collecting contextual feedback."
+source_url: "https://formbricks.com/"
+category: "Open Source"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "in-product-surveys"
+  - "experience-management"
+icon_url: "https://icons.duckduckgo.com/ip3/formbricks.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://formbricks.com/>\n- Repository: <https://github.com/formbricks/formbricks>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 08:49"

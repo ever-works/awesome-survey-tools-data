@@ -1,0 +1,13 @@
+name: "Survicate"
+description: "In-product and website survey tool for capturing contextual user feedback at specific touchpoints. Includes targeting rules, response analytics, and integrations with CRM and product platforms."
+source_url: "https://www.survicate.com/"
+category: "In-Product Surveys"
+tags:
+  - "freemium"
+  - "paid"
+  - "api"
+  - "in-product-surveys"
+  - "user-feedback"
+icon_url: "https://icons.duckduckgo.com/ip3/www.survicate.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.survicate.com/>\n"
+updated_at: "2026-11-21 08:49"

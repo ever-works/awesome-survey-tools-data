@@ -1,0 +1,12 @@
+- id: survey-platforms
+  name: "Survey Platforms"
+- id: nps-and-csat
+  name: "NPS & CSAT"
+- id: in-product-surveys
+  name: "In-Product Surveys"
+- id: open-source
+  name: "Open Source"
+- id: research-panels
+  name: "Research Panels"
+- id: experience-management
+  name: "Experience Management"

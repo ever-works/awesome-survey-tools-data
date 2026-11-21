@@ -1,0 +1,13 @@
+name: "SurveyJS"
+description: "Open-source JavaScript survey library for embedding customizable forms and surveys into web applications. Can be self-hosted and integrated with any backend via API."
+source_url: "https://surveyjs.io/"
+category: "Open Source"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "javascript-library"
+  - "embeddable-surveys"
+icon_url: "https://icons.duckduckgo.com/ip3/surveyjs.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://surveyjs.io/>\n- Repository: <https://github.com/surveyjs/survey-library>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 08:49"
