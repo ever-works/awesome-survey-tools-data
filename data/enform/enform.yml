@@ -1,5 +1,5 @@
 name: "Enform"
-description: "AI survey and form builder that turns a one-sentence description into a survey styled in your website's colours, fonts and tone, shared as one link. It reads written answers and counts what people said, with each count linked to the replies behind it."
+description: "AI survey and form builder that turns a one-sentence description into a survey styled in your website's colours, fonts and logo, shared as one link. It reads written answers and counts what people said, with each count linked to the replies behind it."
 source_url: "https://enform.co/"
 category: "Survey Platforms"
 tags:
@@ -11,5 +11,5 @@ tags:
   - "customer-feedback"
   - "api"
 icon_url: "https://enform.co/icon-512.png"
-markdown: "## Overview\n\nEnform builds a survey or form from a one-sentence description. It reads the website you point it at and styles the form with that site's colours, fonts and tone. The survey is shared as one link and respondents answer on any phone without an account.\n\n## Features\n\n- Survey and form built from a one-sentence prompt, in your brand\n- Reads open-ended written answers and counts what people said; every count opens to the replies behind it\n- One-click remix of a public survey (when the owner allows it)\n- Webhooks, Google Sheets and Slack, public API\n- Claude connector (remote MCP server) to build and publish forms from Claude\n\n## Pricing\n\nFree to start, paid plans available.\n\n## Links\n\n- Website: <https://enform.co/>\n"
+markdown: "## Overview\n\nEnform builds a survey or form from a one-sentence description. It reads the website you point it at and styles the form with that site's colours, fonts and logo. The survey is shared as one link and respondents answer on any screen.\n\n## Features\n\n- Survey and form built from a one-sentence prompt, in your brand\n- Reads open-ended written answers and counts what people said; every count opens to the replies behind it\n- Webhooks, Google Sheets and Slack, public API\n- Claude connector (remote MCP server) to build and publish forms from Claude\n\n## Pricing\n\nFree to start, paid plans available.\n\n## Links\n\n- Website: <https://enform.co/>\n"
 updated_at: "2026-12-11 18:00"
