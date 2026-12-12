@@ -16,4 +16,4 @@ Free to start, paid plans available.
 
 ## Links
 
-- Website: <https://enform.co/?ref=survey-tools-everworks>
+- Website: <https://enform.co/>
